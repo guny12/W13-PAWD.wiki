@@ -1,4 +1,4 @@
-## functionality: 
+blurb this 
 - View/Create/Delete project Tasks
 - Track Project/ Tasks Progress
 - Reflect involved Parties
