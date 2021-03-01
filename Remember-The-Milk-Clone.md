@@ -24,7 +24,12 @@ landing page for Team member (Bonus?) reuse same landing page PUG template
 - e. assign tasks to different users (via Tag, many to many)
 - f. edit a task (notes)
 - Tags ripped 
-  - 1a test
+  -  due date
+  -  user tag
+  -  project
+  -  priority
+  -  task name
+  -  in progress (boolean check box)
 
 ## 2.Lists (Projects)
 - a. can have prepopulated list with if someone is currently working on it or previous done
