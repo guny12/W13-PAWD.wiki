@@ -22,14 +22,17 @@ Users can search through their tasks and projects using attributes as search con
 - f. edit a task (notes)
 
 ## 4.Lists (Projects)
-- a. can have prepopulated list with if someone is currently working on it or previous done
-- b. Track Project/ Tasks Progress
+- a. be able to create a Project with Optional Attributes (Due Date, List, priority, Tags:teammates /Owner)
+- b. be able to delete a Project 
+- c. be able to complete a Project (Log data on "completed Projects" once 100% complete)
+- d. be able to uncomplete a Project and edit the attribute/tasks again. 
+- d. be able to mark a Project's current progress 
+- b. have a list of Project's Tasks.
 
 ## 5.List Summary
 - a. landing page for PROJECT MANAGER/User
 - b. Project quick over view (action on hover or click to show tasks)
 - c. Project create button
-- d. landing page for Team member (Bonus?) reuse same landing page PUG template
 - e. Restrict Permissions for Project Creation
 - f. view current Tasks quick overview and progress
 
@@ -54,5 +57,6 @@ Users can search through their tasks and projects using attributes as search con
 - Code snippets to highlight the best code
 
 ## 8. Bonus Features
-- Display a list of recent commonly used fauxtags.
-- Users can search for other users to view all of their fauxtweets.
+- Autocomplete SmartAdd of Project/Task attributes
+- SubTasks
+- Creating teammates that do not have Project Manager permissions. Only read/write tasks.
