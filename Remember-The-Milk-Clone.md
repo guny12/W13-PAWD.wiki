@@ -1,8 +1,8 @@
-blurb this 
-- View/Create/Delete project Tasks
-- Track Project/ Tasks Progress
-- Reflect involved Parties
-- Search through tags associated as selection, by default searches all tags. 
+The [Project NAME HERE] is a website to help users manage projects and tasks. 
+It will allow users to view/create/delete projects and project tasks.
+Project Managers can track the progress of Projects at a quick glance on their landing page.
+Project Managers can edit various attributes like due dates, assigned users, if it's in progress, project name. 
+Users can search through their tasks and projects using attributes as search conditions.  
 
 ## 1. New account creation, log in, log out, and guest/demo login
 - Users can sign up, log in, and log out.
@@ -33,7 +33,7 @@ blurb this
 - e. Restrict Permissions for Project Creation
 - f. view current Tasks quick overview and progress
 
-## 4.Search
+## 6. Search
 - a. Search through tags associated as selection, by default searches all tags.
 - b. Tags  
   -  due date
