@@ -5,6 +5,6 @@ Welcome to the *(title)* wiki!
 ## [Database](https://github.com/guny12/W12-Remember-The-Milk-Clone/wiki/database-schema)
 Database schema detailing relationships
 
-## [Feature List](https://github.com/guny12/W12-Remember-The-Milk-Clone/wiki/feature-list)
+## [Feature List](https://github.com/guny12/W12-Remember-The-Milk-Clone/wiki/Feature-list)
 List of features
 
