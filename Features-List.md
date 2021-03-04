@@ -10,8 +10,8 @@ Users can search through their tasks and projects using attributes as search con
 - Users can't use certain features without logging in (managing projects/ tagging users?).
 - Logged in users are directed to their Project Lists.
 - Logged out users are directed to a sign up page.
- -- test 
-  ---- test
+ - test 
+  - test
 
 ## 2. Hosting on Heroku
 
