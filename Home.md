@@ -13,3 +13,6 @@ List of API routes
 
 ## [Frontend Routes](https://github.com/guny12/W12-Remember-The-Milk-Clone/wiki/Frontend-Routes)
 List of Frontend Routes
+
+## [User Stories](https://github.com/guny12/W12-Remember-The-Milk-Clone/wiki/User-Stories)
+List of User Stories
