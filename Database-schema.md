@@ -59,3 +59,11 @@
 | ownerId | integer | not null, foreign key references `Users` (many-to-one relationship) |
 | createdAt | date | not null |
 | updatedAt | date | not null |
+
+## `TasksJoins`
+| column name | data type | details |
+| :- | :- | :- |
+| userId | integer | not null, foreign key references `Users` |
+| taskId | integer | not null, foreign key references `Tasks` |
+| createdAt | date | not null |
+| updatedAt | date | not null |
