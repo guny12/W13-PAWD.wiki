@@ -33,7 +33,7 @@ This page displays the current tasks for Project {id}
 - `GET /projects/:id`
 - `POST /projects/:id` //deletes project, redirects to /projects
 
-### `/tasks/:id` //maybe add /project/:id
+### `/tasks/:id`
 #### Task page of Task {id}
 This page displays the current tasks of Task {id} and associated notes
 - `GET /tasks/:id`
