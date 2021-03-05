@@ -16,7 +16,6 @@
 | :- | :- | :- |
 | name | varchar(100) | not null |
 | projectOwnerId | integer | not null, foreign key references `Users` (many-to-one relationship) |
-| assignedStaffId | integer | not null, foreign key references `Users` (many-to-many relationship) |
 | progress | integer | not null |
 | createdAt | date | not null |
 | updatedAt | date | not null |
