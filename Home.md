@@ -1,4 +1,4 @@
-Welcome to the *(title)* wiki!
+Welcome to the TaskMain wiki!
 
 * blurp obout app
 
