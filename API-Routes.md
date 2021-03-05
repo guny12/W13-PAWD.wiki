@@ -1,10 +1,10 @@
-### `/api/Projects/:id/create`
+### `/api/projects/:id/create`
 
 
-### `/api/Projects/:id/create`
- - `POST`
+### `/api/tasks`
+ 
 
-### `/api/Tasks/:id/create`
-POST
-GET
-DELETE
+### Notes
+- `POST /api/notes`
+- `POST /api/notes/:id/update`
+- `DELETE /api/notes/:id/delete`
