@@ -20,22 +20,6 @@
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
-## `ProjectsJoins`
-| column name | data type | details |
-| :- | :- | :- |
-| projectId | varchar(25) | not null, foreign key references `Projects` | 
-| userId | integer | not null, foreign key references `Users` |
-| createdAt | date | not null |
-| updatedAt | date | not null |
-
-## `UsersJoins`
-| column name | data type | details |
-| :- | :- | :- |
-| userId | integer | not null, foreign key references `Users` |
-| contactId | integer | not null, foreign key references `Users` |
-| createdAt | date | not null |
-| updatedAt | date | not null |
-
 ## `Tasks`
 | column name | data type | details |
 | :- | :- | :- |
@@ -56,7 +40,7 @@
 | id | int | not null, primary key |
 | content | text | 
 | taskId | integer | not null, foreign key references `Tasks` (many-to-one relationship) |
-| ownerId | integer | not null, foreign key references `Users` (many-to-one relationship) |
+| userId | integer | not null, foreign key references `Users` (many-to-one relationship) |
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
@@ -65,5 +49,21 @@
 | :- | :- | :- |
 | userId | integer | not null, foreign key references `Users` |
 | taskId | integer | not null, foreign key references `Tasks` |
+| createdAt | date | not null |
+| updatedAt | date | not null |
+
+## `ProjectsJoins`
+| column name | data type | details |
+| :- | :- | :- |
+| projectId | varchar(25) | not null, foreign key references `Projects` | 
+| userId | integer | not null, foreign key references `Users` |
+| createdAt | date | not null |
+| updatedAt | date | not null |
+
+## `UsersJoins`
+| column name | data type | details |
+| :- | :- | :- |
+| userId | integer | not null, foreign key references `Users` |
+| contactId | integer | not null, foreign key references `Users` |
 | createdAt | date | not null |
 | updatedAt | date | not null |
