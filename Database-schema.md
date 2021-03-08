@@ -43,7 +43,8 @@
 | startDate | date |  |
 | dueDate | date |  |
 | priority | integer |  |
-| inProgress | boolean |  |
+| inProgress | boolean | not null, default: false  |
+| inProgress | boolean | not null, default: false |
 | projectId | integer | not null, foreign key references `Lists` (many-to-one relationship) |
 | assignedStaffId | integer | not null, foreign key references `Users` (many-to-one relationship) |
 | createdAt | date | not null |
