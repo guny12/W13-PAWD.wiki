@@ -55,7 +55,7 @@
 ## `ProjectsJoins`
 | column name | data type | details |
 | :- | :- | :- |
-| projectId | varchar(25) | not null, foreign key references `Projects` | 
+| projectId | integer | not null, foreign key references `Projects` | 
 | userId | integer | not null, foreign key references `Users` |
 | createdAt | date | not null |
 | updatedAt | date | not null |
