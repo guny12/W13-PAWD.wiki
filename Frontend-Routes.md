@@ -15,11 +15,11 @@ This page displays a log in form
 This button redirects to / and logs the user out
 - `POST /logout`
 
-### `/user/signup`
+### `/user`
 #### Sign up page
 This page displays a sign up form
-- `GET /signup`
-- `POST /signup`
+- `GET /`
+- `POST /`
 ___
 
 ### `/projects`
