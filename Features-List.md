@@ -1,4 +1,4 @@
-TaskMain is a website to help users manage projects and tasks. 
+(PAWD) Projects All the Way Down is a website to help users manage projects and tasks. 
 It will allow users to view/create/delete projects and project tasks.
 Project Managers can track the progress of Projects at a quick glance on their landing page.
 Project Managers can edit various attributes like due dates, assigned users, if it's in progress, project name. 
