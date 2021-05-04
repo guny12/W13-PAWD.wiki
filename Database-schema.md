@@ -1,4 +1,3 @@
-[DrawSQL Diagram](https://drawsql.app/n-a-41/diagrams/remember-the-milk#)
 
 ## `Users`
 | column name | data type | details |
